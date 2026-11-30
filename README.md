@@ -31,8 +31,8 @@ Overall score: **6.2 / 10**
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Dangerous-Workflow** (-1/10) — no workflows found
 - **Token-Permissions** (-1/10) — No tokens found
+- **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## Source
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 139,919 · **Forks**: 20,084 · **Open issues**: 74,906 · **Contributors**: 2,455
+- **Stars**: 139,973 · **Forks**: 20,084 · **Open issues**: 74,930 · **Contributors**: 2,455
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 764 · **Closed issues**: 65713 · **Open issues**: 9193 · **Commits**: 69251
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 772 · **Closed issues**: 65727 · **Open issues**: 9203 · **Commits**: 69251
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 184 | 202 | 287 | 565 |
-| last60d | 2026-09-30 | 0 | 0 | 260 | 600 | 566 | 1017 |
-| 90d | 2026-08-31 | 0 | 0 | 299 | 983 | 771 | 1474 |
-| last180d | 2026-06-02 | 0 | 0 | 373 | 1894 | 1115 | 2329 |
-| 360d | 2025-12-04 | 0 | 0 | 465 | 3958 | 1637 | 3792 |
-| last720d | 2024-12-09 | 0 | 0 | 539 | 7939 | 2442 | 7376 |
+| 30d | 2026-10-31 | 0 | 0 | 192 | 202 | 302 | 565 |
+| last60d | 2026-10-01 | 0 | 0 | 267 | 602 | 570 | 1017 |
+| 90d | 2026-09-01 | 0 | 0 | 307 | 964 | 772 | 1474 |
+| last180d | 2026-06-03 | 0 | 0 | 382 | 1889 | 1130 | 2329 |
+| 360d | 2025-12-05 | 0 | 0 | 474 | 3952 | 1651 | 3792 |
+| last720d | 2024-12-10 | 0 | 0 | 547 | 7931 | 2458 | 7371 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for go lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:05:53Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:37:02Z._
