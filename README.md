@@ -14,11 +14,11 @@ x install go
 
 ## Code insight
 
-Total: **2,946,214** lines of code across **13281** files in the top 5 languages.
+Total: **2,946,826** lines of code across **13282** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,733,946 | 505,660 | 284,029 | 12445 |
+| Go | 2,734,558 | 505,702 | 284,075 | 12446 |
 | AssemblyGAS | 164,056 | 21,551 | 17,496 | 718 |
 | Json | 14,177 | 0 | 124 | 38 |
 | Html | 12,545 | 37 | 350 | 15 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 138,291 · **Forks**: 20,006 · **Open issues**: 75,349 · **Contributors**: 2,469
+- **Stars**: 138,314 · **Forks**: 19,609 · **Open issues**: 75,355 · **Contributors**: 2,469
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 870 · **Closed issues**: 66061 · **Open issues**: 9288 · **Commits**: 69609
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 876 · **Closed issues**: 66072 · **Open issues**: 9283 · **Commits**: 69619
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 222 | 283 | 377 | 458 |
-| last60d | 2026-10-17 | 0 | 0 | 330 | 698 | 609 | 1182 |
-| 90d | 2026-09-17 | 0 | 0 | 396 | 1068 | 840 | 1605 |
-| last180d | 2026-06-19 | 0 | 0 | 469 | 1990 | 1223 | 2589 |
-| 360d | 2025-12-21 | 0 | 0 | 567 | 4078 | 1740 | 4068 |
-| last720d | 2024-12-26 | 0 | 0 | 640 | 8048 | 2525 | 7659 |
+| 30d | 2026-11-17 | 0 | 0 | 224 | 285 | 366 | 468 |
+| last60d | 2026-10-18 | 0 | 0 | 335 | 705 | 596 | 1192 |
+| 90d | 2026-09-18 | 0 | 0 | 400 | 1071 | 831 | 1615 |
+| last180d | 2026-06-20 | 0 | 0 | 475 | 1996 | 1217 | 2599 |
+| 360d | 2025-12-22 | 0 | 0 | 573 | 4080 | 1731 | 4078 |
+| last720d | 2024-12-27 | 0 | 0 | 646 | 8051 | 2519 | 7668 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for go lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:09:51Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:22:14Z._
