@@ -14,12 +14,12 @@ x install go
 
 ## Code insight
 
-Total: **2,947,329** lines of code across **13285** files in the top 5 languages.
+Total: **2,947,277** lines of code across **13286** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,735,057 | 505,814 | 284,133 | 12449 |
-| AssemblyGAS | 164,060 | 21,552 | 17,497 | 718 |
+| Go | 2,734,953 | 505,725 | 284,130 | 12450 |
+| AssemblyGAS | 164,112 | 21,560 | 17,503 | 718 |
 | Json | 14,177 | 0 | 124 | 38 |
 | Html | 12,545 | 37 | 350 | 15 |
 | Yaml | 7,121 | 592 | 384 | 65 |
@@ -42,41 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 138,449 · **Forks**: 19,645 · **Open issues**: 75,475 · **Contributors**: 2,475
+- **Stars**: 138,445 · **Forks**: 19,595 · **Open issues**: 75,492 · **Contributors**: 2,475
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 913 · **Closed issues**: 66122 · **Open issues**: 9353 · **Commits**: 69645
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 928 · **Closed issues**: 66131 · **Open issues**: 9361 · **Commits**: 69649
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 219 | 265 | 414 | 303 |
-| last60d | 2026-10-24 | 0 | 0 | 358 | 635 | 636 | 1131 |
-| 90d | 2026-09-24 | 0 | 0 | 427 | 1015 | 885 | 1553 |
-| last180d | 2026-06-26 | 0 | 0 | 510 | 1967 | 1283 | 2577 |
-| 360d | 2025-12-28 | 0 | 0 | 609 | 4086 | 1808 | 4073 |
-| last720d | 2025-01-02 | 0 | 0 | 683 | 8055 | 2591 | 7678 |
-
-## Distribution status
-
-Reported by **1185** distros on [repology.org](https://repology.org/project/go). **71** are ✅ on the latest upstream release, **128** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.26.5` | 🪦 legacy |
-| Debian 14 | `1.26.5` | 🪦 legacy |
-| Debian 13 | `1.23.1` | 🪦 legacy |
-| Ubuntu 26.04 LTS | `1.25.14` | 🪦 legacy |
-| Ubuntu 24.04 LTS | `1.25.14` | 🪦 legacy |
-| Arch | `1.27.5` | ✅ latest |
-| Homebrew | `1.27.5` | ✅ latest |
-| Fedora rawhide | `1.27.5` | ✅ latest |
-| Nix unstable | `1.27.4` | ⚠️ outdated |
-| Void | `1.27.5` | ✅ latest |
-| Alpine edge | `1.27.5` | ✅ latest |
-| openSUSE Tumbleweed | `1.27` | 🪦 legacy |
+| 30d | 2026-11-24 | 0 | 0 | 216 | 256 | 416 | 306 |
+| last60d | 2026-10-25 | 0 | 0 | 373 | 632 | 642 | 1134 |
+| 90d | 2026-09-25 | 0 | 0 | 437 | 1015 | 889 | 1556 |
+| last180d | 2026-06-27 | 0 | 0 | 524 | 1973 | 1294 | 2581 |
+| 360d | 2025-12-29 | 0 | 0 | 624 | 4091 | 1813 | 4077 |
+| last720d | 2025-01-03 | 0 | 0 | 698 | 8051 | 2596 | 7675 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for go lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:43:45Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:35:19Z._
