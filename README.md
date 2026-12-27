@@ -42,22 +42,41 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 138,530 · **Forks**: 19,602 · **Open issues**: 75,507 · **Contributors**: 2,475
+- **Stars**: 138,631 · **Forks**: 19,610 · **Open issues**: 75,523 · **Contributors**: 2,475
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 936 · **Closed issues**: 66133 · **Open issues**: 9374 · **Commits**: 69651
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 948 · **Closed issues**: 66135 · **Open issues**: 9388 · **Commits**: 69651
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 220 | 249 | 412 | 308 |
-| last60d | 2026-10-26 | 0 | 0 | 377 | 564 | 643 | 1136 |
-| 90d | 2026-09-26 | 0 | 0 | 445 | 1012 | 895 | 1558 |
-| last180d | 2026-06-28 | 0 | 0 | 532 | 1969 | 1306 | 2583 |
-| 360d | 2025-12-30 | 0 | 0 | 632 | 4088 | 1824 | 4079 |
-| last720d | 2025-01-04 | 0 | 0 | 705 | 8045 | 2608 | 7667 |
+| 30d | 2026-11-27 | 0 | 0 | 221 | 229 | 416 | 212 |
+| last60d | 2026-10-28 | 0 | 0 | 381 | 522 | 621 | 997 |
+| 90d | 2026-09-28 | 0 | 0 | 451 | 983 | 891 | 1443 |
+| last180d | 2026-06-30 | 0 | 0 | 544 | 1946 | 1314 | 2537 |
+| 360d | 2026-01-01 | 0 | 0 | 643 | 4085 | 1838 | 4060 |
+| last720d | 2025-01-06 | 0 | 0 | 717 | 8034 | 2620 | 7667 |
+
+## Distribution status
+
+Reported by **1188** distros on [repology.org](https://repology.org/project/go). **75** are ✅ on the latest upstream release, **125** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.26.5` | 🪦 legacy |
+| Debian 14 | `1.26.5` | 🪦 legacy |
+| Debian 13 | `1.23.1` | 🪦 legacy |
+| Ubuntu 26.04 LTS | `1.25.14` | 🪦 legacy |
+| Ubuntu 24.04 LTS | `1.25.14` | 🪦 legacy |
+| Arch | `1.27.5` | ✅ latest |
+| Homebrew | `1.27.5` | ✅ latest |
+| Fedora rawhide | `1.27.5` | ✅ latest |
+| Nix unstable | `1.27.5` | ✅ latest |
+| Void | `1.27.5` | ✅ latest |
+| Alpine edge | `1.27.5` | ✅ latest |
+| openSUSE Tumbleweed | `1.27` | 🪦 legacy |
 
 ## Improve this data
 
@@ -68,4 +87,4 @@ Install metadata for go lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:45:19Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:18:27Z._
