@@ -14,12 +14,12 @@ x install go
 
 ## Code insight
 
-Total: **2,947,438** lines of code across **13288** files in the top 5 languages.
+Total: **2,947,765** lines of code across **13291** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,735,114 | 505,779 | 284,169 | 12452 |
-| AssemblyGAS | 164,112 | 21,560 | 17,503 | 718 |
+| Go | 2,735,451 | 505,856 | 284,239 | 12455 |
+| AssemblyGAS | 164,102 | 21,562 | 17,503 | 718 |
 | Json | 14,177 | 0 | 124 | 38 |
 | Html | 12,545 | 37 | 350 | 15 |
 | Yaml | 7,121 | 592 | 384 | 65 |
@@ -30,9 +30,9 @@ Overall score: **6.2 / 10**
 
 Lowest-scoring checks:
 
+- **Dangerous-Workflow** (-1/10) — no workflows found
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (-1/10) — No tokens found
-- **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## Source
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 138,719 · **Forks**: 19,619 · **Open issues**: 75,578 · **Contributors**: 2,474
+- **Stars**: 138,726 · **Forks**: 19,619 · **Open issues**: 75,603 · **Contributors**: 2,476
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 971 · **Closed issues**: 66152 · **Open issues**: 9426 · **Commits**: 69658
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 984 · **Closed issues**: 66168 · **Open issues**: 9435 · **Commits**: 69666
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 237 | 220 | 443 | 219 |
-| last60d | 2026-10-30 | 0 | 0 | 401 | 513 | 652 | 1004 |
-| 90d | 2026-09-30 | 0 | 0 | 473 | 927 | 915 | 1450 |
-| last180d | 2026-07-02 | 0 | 0 | 567 | 1936 | 1354 | 2544 |
-| 360d | 2026-01-03 | 0 | 0 | 665 | 4091 | 1878 | 4067 |
-| last720d | 2025-01-08 | 0 | 0 | 739 | 8011 | 2655 | 7660 |
+| 30d | 2026-11-30 | 0 | 0 | 244 | 217 | 446 | 227 |
+| last60d | 2026-10-31 | 0 | 0 | 413 | 520 | 661 | 1012 |
+| 90d | 2026-10-01 | 0 | 0 | 485 | 936 | 913 | 1458 |
+| last180d | 2026-07-03 | 0 | 0 | 580 | 1947 | 1363 | 2552 |
+| 360d | 2026-01-04 | 0 | 0 | 677 | 4105 | 1885 | 4075 |
+| last720d | 2025-01-09 | 0 | 0 | 751 | 8005 | 2662 | 7656 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for go lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:35:26Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:03:02Z._
