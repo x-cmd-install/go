@@ -42,41 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 138,757 · **Forks**: 19,623 · **Open issues**: 75,637 · **Contributors**: 2,477
+- **Stars**: 138,805 · **Forks**: 19,627 · **Open issues**: 75,651 · **Contributors**: 2,477
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 969 · **Closed issues**: 66192 · **Open issues**: 9445 · **Commits**: 69678
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 977 · **Closed issues**: 66198 · **Open issues**: 9453 · **Commits**: 69678
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 222 | 231 | 448 | 233 |
-| last60d | 2026-11-01 | 0 | 0 | 396 | 542 | 669 | 1024 |
-| 90d | 2026-10-02 | 0 | 0 | 470 | 955 | 914 | 1470 |
-| last180d | 2026-07-04 | 0 | 0 | 565 | 1968 | 1372 | 2564 |
-| 360d | 2026-01-05 | 0 | 0 | 661 | 4115 | 1893 | 4087 |
-| last720d | 2025-01-10 | 0 | 0 | 735 | 8018 | 2670 | 7663 |
-
-## Distribution status
-
-Reported by **1192** distros on [repology.org](https://repology.org/project/go). **75** are ✅ on the latest upstream release, **125** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.26.5` | 🪦 legacy |
-| Debian 14 | `1.26.5` | 🪦 legacy |
-| Debian 13 | `1.24.4` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.25.14` | 🪦 legacy |
-| Ubuntu 24.04 LTS | `1.25.14` | 🪦 legacy |
-| Arch | `1.27.5` | ✅ latest |
-| Homebrew | `1.27.5` | ✅ latest |
-| Fedora rawhide | `1.27.5` | ✅ latest |
-| Nix unstable | `1.27.5` | ✅ latest |
-| Void | `1.27.5` | ✅ latest |
-| Alpine edge | `1.27.5` | ✅ latest |
-| openSUSE Tumbleweed | `1.27` | 🪦 legacy |
+| 30d | 2026-12-02 | 0 | 0 | 226 | 211 | 449 | 233 |
+| last60d | 2026-11-02 | 0 | 0 | 401 | 514 | 663 | 1024 |
+| 90d | 2026-10-03 | 0 | 0 | 470 | 959 | 920 | 1470 |
+| last180d | 2026-07-05 | 0 | 0 | 570 | 1968 | 1380 | 2564 |
+| 360d | 2026-01-06 | 0 | 0 | 669 | 4117 | 1896 | 4087 |
+| last720d | 2025-01-11 | 0 | 0 | 743 | 8021 | 2677 | 7661 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for go lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:06:51Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:28:07Z._
