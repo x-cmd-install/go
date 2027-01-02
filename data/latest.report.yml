@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:26:48Z
+  collectedAt: 2027-01-02T07:03:40Z
 timeline:
   created: 2014-08-19
   lastCommit: 2026-12-31
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 138805
-  watcher: 3383
-  fork: 19627
+  star: 138836
+  watcher: 3382
+  fork: 19629
   release: 0
   contributor: 2477
-  pullRequest: 6104
-  issue: 75651
+  pullRequest: 6115
+  issue: 75664
 language:
   Go: 61678190
   Assembly: 3485395
@@ -38,63 +38,63 @@ language:
 totalBytes: 68053130
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
-    openPR: 226
-    closedIssue: 211
-    openIssue: 449
+    openPR: 228
+    closedIssue: 190
+    openIssue: 440
     commit: 233
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
-    openPR: 401
-    closedIssue: 514
-    openIssue: 663
+    openPR: 406
+    closedIssue: 496
+    openIssue: 668
     commit: 1024
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
-    openPR: 470
-    closedIssue: 959
-    openIssue: 920
+    openPR: 479
+    closedIssue: 954
+    openIssue: 925
     commit: 1470
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
-    openPR: 570
-    closedIssue: 1968
-    openIssue: 1380
+    openPR: 581
+    closedIssue: 1965
+    openIssue: 1382
     commit: 2564
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 0
-    openPR: 669
-    closedIssue: 4117
-    openIssue: 1896
+    openPR: 680
+    closedIssue: 4099
+    openIssue: 1904
     commit: 4087
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 0
-    openPR: 743
+    openPR: 754
     closedIssue: 8021
-    openIssue: 2677
+    openIssue: 2686
     commit: 7661
 total:
   release: 0
   mergedPR: 1
-  openPR: 977
-  closedIssue: 66198
-  openIssue: 9453
+  openPR: 988
+  closedIssue: 66200
+  openIssue: 9464
   commit: 69678
 ---
 path: /home/runner/.x-repo/github.com/golang/go
-collectedAt: 2027-01-01T07:27:46Z
+collectedAt: 2027-01-02T07:04:54Z
 loc:
   Go:
     code: 2736561
