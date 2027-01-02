@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 138,805 · **Forks**: 19,627 · **Open issues**: 75,651 · **Contributors**: 2,477
+- **Stars**: 138,836 · **Forks**: 19,629 · **Open issues**: 75,664 · **Contributors**: 2,477
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 977 · **Closed issues**: 66198 · **Open issues**: 9453 · **Commits**: 69678
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 988 · **Closed issues**: 66200 · **Open issues**: 9464 · **Commits**: 69678
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 226 | 211 | 449 | 233 |
-| last60d | 2026-11-02 | 0 | 0 | 401 | 514 | 663 | 1024 |
-| 90d | 2026-10-03 | 0 | 0 | 470 | 959 | 920 | 1470 |
-| last180d | 2026-07-05 | 0 | 0 | 570 | 1968 | 1380 | 2564 |
-| 360d | 2026-01-06 | 0 | 0 | 669 | 4117 | 1896 | 4087 |
-| last720d | 2025-01-11 | 0 | 0 | 743 | 8021 | 2677 | 7661 |
+| 30d | 2026-12-03 | 0 | 0 | 228 | 190 | 440 | 233 |
+| last60d | 2026-11-03 | 0 | 0 | 406 | 496 | 668 | 1024 |
+| 90d | 2026-10-04 | 0 | 0 | 479 | 954 | 925 | 1470 |
+| last180d | 2026-07-06 | 0 | 0 | 581 | 1965 | 1382 | 2564 |
+| 360d | 2026-01-07 | 0 | 0 | 680 | 4099 | 1904 | 4087 |
+| last720d | 2025-01-12 | 0 | 0 | 754 | 8021 | 2686 | 7661 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for go lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:28:07Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:05:16Z._
